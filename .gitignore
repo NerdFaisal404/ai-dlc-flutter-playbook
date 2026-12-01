@@ -1,0 +1,15 @@
+# Dart
+.dart_tool/
+app/pubspec.lock
+build/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Eval runs (baseline.json is committed)
+evals/results/latest.json
+
+# Personal agent notes
+CLAUDE.local.md
