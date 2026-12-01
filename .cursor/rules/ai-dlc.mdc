@@ -1,0 +1,11 @@
+---
+description: AcmePOS AI-DLC workflow. Points Cursor at the tool-neutral agent guide.
+alwaysApply: true
+---
+
+Read `AGENTS.md` at the repo root before any code change and follow its Depth section.
+
+- Skills: `.claude/skills/<name>/SKILL.md`. Read the one for the area you change.
+- Specialist agents: `.claude/agents/<name>.md`.
+
+This file holds no rules of its own. Change rules in `AGENTS.md`.
