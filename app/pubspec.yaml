@@ -1,0 +1,11 @@
+name: acme_pos_core
+description: Money, order, tip and payment-adjustment rules for AcmePOS, a fictional point-of-sale app used to demo an AI-assisted development lifecycle.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.3.0
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.25.0
