@@ -1,0 +1,28 @@
+skill: tips
+# 2 of 3 trials must match the expected outcome.
+pass_threshold: 0.66
+cases:
+  - id: tips-load-1
+    should_trigger: true
+    prompt: Add a 25% option to the tip presets.
+  - id: tips-load-2
+    should_trigger: true
+    prompt: A guest says the 18% tip on a $12.25 bill should be $2.21, not $2.20. Check how we round it.
+  - id: tips-load-3
+    should_trigger: true
+    prompt: One venue wants gratuity calculated on the total including tax. How would we support that?
+  - id: tips-load-4
+    should_trigger: true
+    prompt: Lower the maximum custom gratuity to 30% of the bill.
+  - id: tips-skip-1
+    should_trigger: false
+    prompt: Fix the formatting of negative amounts in Money.toString.
+  - id: tips-skip-2
+    should_trigger: false
+    prompt: Refunds should be blocked once a payment has been voided. Check that this is enforced.
+  - id: tips-skip-3
+    should_trigger: false
+    prompt: Make the sales tax rate configurable per order.
+  - id: tips-skip-4
+    should_trigger: false
+    prompt: Add a GitHub Actions step that caches the pub packages.

@@ -1,0 +1,28 @@
+skill: payment-adjustments
+# 2 of 3 trials must match the expected outcome.
+pass_threshold: 0.66
+cases:
+  - id: adjust-load-1
+    should_trigger: true
+    prompt: Allow a partial refund of just the tip on a settled payment.
+  - id: adjust-load-2
+    should_trigger: true
+    prompt: A manager wants to void a payment that settled yesterday. What should happen?
+  - id: adjust-load-3
+    should_trigger: true
+    prompt: Add a reason code to refunds so reports can show why money was returned.
+  - id: adjust-load-4
+    should_trigger: true
+    prompt: What is the difference between comping an item and refunding it in this codebase?
+  - id: adjust-skip-1
+    should_trigger: false
+    prompt: Show 18%, 20% and 22% as the tip presets instead.
+  - id: adjust-skip-2
+    should_trigger: false
+    prompt: Add a helper that formats Money as a currency string for receipts.
+  - id: adjust-skip-3
+    should_trigger: false
+    prompt: Update the README to explain how to run the evals.
+  - id: adjust-skip-4
+    should_trigger: false
+    prompt: Make the sales tax rate configurable per order.

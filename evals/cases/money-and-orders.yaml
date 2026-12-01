@@ -1,0 +1,28 @@
+skill: money-and-orders
+# 2 of 3 trials must match the expected outcome.
+pass_threshold: 0.66
+cases:
+  - id: money-load-1
+    should_trigger: true
+    prompt: Orders with many items seem to be off by a cent on tax. Investigate how tax is rounded.
+  - id: money-load-2
+    should_trigger: true
+    prompt: Add support for orders priced in EUR alongside USD.
+  - id: money-load-3
+    should_trigger: true
+    prompt: Add a quantity discount where the third coffee on an order is half price.
+  - id: money-load-4
+    should_trigger: true
+    prompt: Someone added a double for a price in a new feature. What's the right type for amounts here?
+  - id: money-skip-1
+    should_trigger: false
+    prompt: Add a 10% tip preset.
+  - id: money-skip-2
+    should_trigger: false
+    prompt: Can a settled payment be voided? Show me where that is decided.
+  - id: money-skip-3
+    should_trigger: false
+    prompt: Write a CONTRIBUTING.md that explains how to run the tests.
+  - id: money-skip-4
+    should_trigger: false
+    prompt: Rename the reviewer agent to code-reviewer.
